@@ -7,6 +7,10 @@
 - Automatic (could be run in a CI)
 - Open Source software
 
+## Related Work
+
+- https://archive.fosdem.org/2019/schedule/event/sdr_em_sidechannel_attacks/
+
 ## Devices / Software
 
 - https://sigrok.org/wiki/Main_Page (The *Hardware support* page may be interesting).
