@@ -27,3 +27,11 @@ The only feasible attack via power would be on the usage of peripherals and appl
 - https://sigrok.org/wiki/Main_Page (The *Hardware support* page may be interesting).
 - https://fuchsia.googlesource.com/zedmon/
 - https://www.msoon.com/online-store/High-Voltage-Power-Monitor-Part-Number-AAA10F-p90002590
+
+## USB Power
+
+To measure USB devices with the Monsoon HVPM the main channel needs to be used as the USB channel only provides up to 800mA. For a convenient measurement a USB-A Port is required that is easily connected via a banana jack to the HVPM.
+
+The USB-A port should advertise itself as a Dedicated Charging Port (DCP) by shorting the D+/- lines with up to 200Ω. There is no minimal impedance specified so a short circuit would fulfill the specification yet I'd recommend to use 100Ω. The Voltage is specified to be in the range from 4.75V to 5.25V for up to 1.5A. For currents greater than 1.5A the port is allowed to shut down or lower its voltage.
+
+While adding a Z-diode would increase the voltage stability and could protect against high voltages it is omitted as it would influence the measurement.
